@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "nombre": "Ositos de Gominola",
+        "precio": 1.50,
+        "imagen": "ositos.jpg"
+    },
+    {
+        "id": 2,
+        "nombre": "Chupa Chups",
+        "precio": 0.80,
+        "imagen": "chupachups.jpg"
+    },
+    {
+        "id": 3,
+        "nombre": "Nubes",
+        "precio": 1.20,
+        "imagen": "nubes.jpg"
+    },
+    {
+        "id": 4,
+        "nombre": "Regaliz",
+        "precio": 1.00,
+        "imagen": "regaliz.jpg"
+    },
+    {
+        "id": 5,
+        "nombre": "Piruleta Corazón",
+        "precio": 0.90,
+        "imagen": "piruleta.jpg"
+    }
+]

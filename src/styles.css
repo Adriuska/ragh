@@ -1,0 +1,80 @@
+/* Global styles for Canday */
+:root {
+    --rosa-pastel: #ffb6c1;
+    --azul-pastel: #add8e6;
+    --text-dark: #333;
+}
+
+body {
+    font-family: 'Comic Neue', Arial, sans-serif;
+    background: linear-gradient(120deg, #fff7fb 0%, #f0fbff 100%);
+    color: var(--text-dark);
+    margin: 0;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Fredoka One', 'Comic Neue', cursive;
+}
+
+/* Navbar custom */
+.navbar-canday {
+    background: linear-gradient(90deg, var(--rosa-pastel), var(--azul-pastel));
+}
+
+.navbar-canday .nav-link {
+    color: #fff !important;
+    font-weight: 600;
+}
+
+/* Buttons */
+.btn-candy {
+    background: var(--rosa-pastel);
+    border: none;
+    color: #fff;
+    transition: background .2s ease, transform .08s ease;
+}
+
+.btn-candy:hover {
+    background: var(--azul-pastel);
+    color: #222;
+    transform: translateY(-2px);
+}
+
+/* Cards */
+.card-candy {
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.card-candy .card-img-top {
+    object-fit: cover;
+    height: 160px;
+}
+
+/* Footer */
+.footer-candy {
+    background: var(--azul-pastel);
+    color: #fff;
+    padding: 1.5rem 0;
+}
+
+.footer-candy a {
+    color: #fff;
+    text-decoration: none;
+}
+
+/* Banner */
+.banner-candy {
+    background: linear-gradient(90deg, rgba(255, 182, 193, 0.12), rgba(173, 216, 230, 0.12));
+    border-radius: 16px;
+    padding: 2rem;
+    text-align: center;
+}
+
+/* Small helpers */
+.container-padded {
+    padding: 2rem 1rem;
+}

@@ -1,0 +1,12 @@
+<div class="row g-3">
+    <div class="col-md-4" *ngFor="let p of productos">
+        <div class="card card-candy">
+            <img [src]="'assets/'+p.imagen" class="card-img-top" alt="{{p.nombre}}">
+            <div class="card-body">
+                <h5 class="card-title">{{p.nombre}}</h5>
+                <p class="card-text">Precio: €{{p.precio}}</p>
+                <button class="btn btn-candy" (click)="addToCart(p)">Añadir al carrito</button>
+            </div>
+        </div>
+    </div>
+</div>

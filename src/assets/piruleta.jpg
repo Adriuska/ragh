@@ -1,0 +1,7 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300' viewBox='0 0 400 300'>
+  <rect width='100%' height='100%' fill='#fff7fb'/>
+  <circle cx='160' cy='120' r='56' fill='#ffb6c1'/>
+  <circle cx='160' cy='120' r='36' fill='#ffd1e0'/>
+  <rect x='220' y='150' width='8' height='90' fill='#8a5a9b' transform='rotate(30 224 195)'/>
+  <text x='200' y='280' font-size='20' text-anchor='middle' fill='#ff7fb3'>Piruleta</text>
+</svg>

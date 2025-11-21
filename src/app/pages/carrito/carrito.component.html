@@ -1,0 +1,16 @@
+<h2>Tu carrito</h2>
+<div *ngIf="items.length===0">Tu carrito está vacío.</div>
+<ul class="list-group" *ngIf="items.length>0">
+    <li class="list-group-item d-flex justify-content-between align-items-center" *ngFor="let it of items; let i=index">
+        <div>
+            <strong>{{it.nombre}}</strong>
+            <div>€{{it.precio}}</div>
+        </div>
+        <div>
+            <button class="btn btn-sm btn-danger" (click)="remove(i)">Eliminar</button>
+        </div>
+    </li>
+</ul>
+<div class="mt-3" *ngIf="items.length>0">
+    <button class="btn btn-candy" (click)="checkout()">Comprar</button>
+</div>
